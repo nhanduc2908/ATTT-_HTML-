@@ -1,0 +1,287 @@
+Chapter04_DigitalSignature/
+│
+├── index.html                               # Trang chủ chương
+├── overview.html                            # Tổng quan chương
+├── theory.html                              # Lý thuyết tổng hợp
+├── roadmap.html                             # Lộ trình học
+├── comparison.html                          # So sánh các thuật toán
+├── glossary.html                            # Thuật ngữ
+├── requirements.html                        # Yêu cầu học tập
+├── references.html                          # Tài liệu tham khảo
+├── changelog.html                           # Lịch sử cập nhật
+│
+├── algorithms/
+│
+│   ├── hash/
+│   │
+│   │   ├── overview.html                    # Tổng quan Hash
+│   │   ├── theory.html                      # Lý thuyết Hash
+│   │   ├── algorithm.html                   # Thuật toán Hash
+│   │   ├── formula.html                     # Công thức
+│   │   ├── flowchart.html                   # Lưu đồ
+│   │   ├── visualization.html               # Minh họa
+│   │   ├── animation.html                   # Mô phỏng
+│   │   ├── demo.html                        # Demo
+│   │   ├── example.html                     # Ví dụ
+│   │   ├── applications.html                # Ứng dụng
+│   │   ├── security.html                    # Độ an toàn
+│   │   ├── complexity.html                  # Độ phức tạp
+│   │   ├── comparison.html                  # So sánh MD5/SHA
+│   │   ├── exercises.html                   # Bài tập
+│   │   ├── quiz.html                        # Trắc nghiệm
+│   │   ├── faq.html                         # FAQ
+│   │   ├── requirements.html                # Yêu cầu
+│   │   ├── references.html                  # Tài liệu
+│   │   │
+│   │   ├── python/
+│   │   │      hash.py
+│   │   │
+│   │   ├── js/
+│   │   │      hash.js
+│   │   │
+│   │   ├── css/
+│   │   │      hash.css
+│   │   │
+│   │   └── assets/
+│   │
+│   ├── rsa/
+│   │
+│   │   ├── overview.html
+│   │   ├── theory.html
+│   │   ├── algorithm.html
+│   │   ├── formula.html
+│   │   ├── key_generation.html
+│   │   ├── sign.html
+│   │   ├── verify.html
+│   │   ├── flowchart.html
+│   │   ├── visualization.html
+│   │   ├── animation.html
+│   │   ├── demo.html
+│   │   ├── example.html
+│   │   ├── applications.html
+│   │   ├── security.html
+│   │   ├── attacks.html
+│   │   ├── complexity.html
+│   │   ├── comparison.html
+│   │   ├── exercises.html
+│   │   ├── quiz.html
+│   │   ├── faq.html
+│   │   ├── requirements.html
+│   │   ├── references.html
+│   │   │
+│   │   ├── python/
+│   │   │      rsa.py
+│   │   │      rsa_keygen.py
+│   │   │      rsa_sign.py
+│   │   │      rsa_verify.py
+│   │   │
+│   │   ├── js/
+│   │   │      rsa.js
+│   │   │      rsa_animation.js
+│   │   │
+│   │   ├── css/
+│   │   │      rsa.css
+│   │   │
+│   │   └── assets/
+│   │
+│   ├── elgamal/
+│   │
+│   │   ├── overview.html
+│   │   ├── theory.html
+│   │   ├── algorithm.html
+│   │   ├── formula.html
+│   │   ├── key_generation.html
+│   │   ├── sign.html
+│   │   ├── verify.html
+│   │   ├── flowchart.html
+│   │   ├── visualization.html
+│   │   ├── animation.html
+│   │   ├── demo.html
+│   │   ├── example.html
+│   │   ├── applications.html
+│   │   ├── security.html
+│   │   ├── attacks.html
+│   │   ├── complexity.html
+│   │   ├── comparison.html
+│   │   ├── exercises.html
+│   │   ├── quiz.html
+│   │   ├── faq.html
+│   │   ├── requirements.html
+│   │   ├── references.html
+│   │   │
+│   │   ├── python/
+│   │   │      elgamal.py
+│   │   │      elgamal_keygen.py
+│   │   │      elgamal_sign.py
+│   │   │      elgamal_verify.py
+│   │   │
+│   │   ├── js/
+│   │   │      elgamal.js
+│   │   │
+│   │   ├── css/
+│   │   │      elgamal.css
+│   │   │
+│   │   └── assets/
+│   │
+│   ├── dss/
+│   │
+│   │   ├── overview.html
+│   │   ├── theory.html
+│   │   ├── algorithm.html
+│   │   ├── formula.html
+│   │   ├── key_generation.html
+│   │   ├── sign.html
+│   │   ├── verify.html
+│   │   ├── flowchart.html
+│   │   ├── visualization.html
+│   │   ├── animation.html
+│   │   ├── demo.html
+│   │   ├── example.html
+│   │   ├── applications.html
+│   │   ├── security.html
+│   │   ├── attacks.html
+│   │   ├── complexity.html
+│   │   ├── comparison.html
+│   │   ├── exercises.html
+│   │   ├── quiz.html
+│   │   ├── faq.html
+│   │   ├── requirements.html
+│   │   ├── references.html
+│   │   │
+│   │   ├── python/
+│   │   │      dss.py
+│   │   │      dss_keygen.py
+│   │   │      dss_sign.py
+│   │   │      dss_verify.py
+│   │   │
+│   │   ├── js/
+│   │   ├── css/
+│   │   └── assets/
+│   │
+│   └── undeniable/
+│
+│       ├── overview.html
+│       ├── theory.html
+│       ├── algorithm.html
+│       ├── formula.html
+│       ├── confirmation.html
+│       ├── denial.html
+│       ├── flowchart.html
+│       ├── visualization.html
+│       ├── animation.html
+│       ├── demo.html
+│       ├── example.html
+│       ├── applications.html
+│       ├── security.html
+│       ├── attacks.html
+│       ├── complexity.html
+│       ├── comparison.html
+│       ├── exercises.html
+│       ├── quiz.html
+│       ├── faq.html
+│       ├── requirements.html
+│       ├── references.html
+│       │
+│       ├── python/
+│       ├── js/
+│       ├── css/
+│       └── assets/
+│
+├── support/
+│
+│   ├── euclid/
+│   ├── extended_euclid/
+│   ├── modular_power/
+│   ├── miller_rabin/
+│   ├── prime_generation/
+│   ├── secure_random/
+│   ├── message_encoding/
+│   ├── padding/
+│   └── hash_library/
+│
+│   (Mỗi thư mục đều có:)
+│
+│       overview.html
+│       theory.html
+│       algorithm.html
+│       formula.html
+│       flowchart.html
+│       visualization.html
+│       animation.html
+│       demo.html
+│       example.html
+│       applications.html
+│       complexity.html
+│       exercises.html
+│       quiz.html
+│       faq.html
+│       requirements.html
+│       references.html
+│       python/
+│       js/
+│       css/
+│       assets/
+│
+├── examples/
+│
+│   ├── rsa_examples.html
+│   ├── hash_examples.html
+│   ├── elgamal_examples.html
+│   ├── dss_examples.html
+│   └── undeniable_examples.html
+│
+├── exercises/
+│
+│   ├── practice_level1.html
+│   ├── practice_level2.html
+│   ├── practice_level3.html
+│   ├── exam_review.html
+│   └── answer.html
+│
+├── quizzes/
+│
+│   ├── quiz_hash.html
+│   ├── quiz_rsa.html
+│   ├── quiz_elgamal.html
+│   ├── quiz_dss.html
+│   ├── quiz_undeniable.html
+│   └── final_quiz.html
+│
+├── simulations/
+│
+│   ├── signature_process.html
+│   ├── rsa_animation.html
+│   ├── elgamal_animation.html
+│   ├── dss_animation.html
+│   └── hash_animation.html
+│
+├── python/
+│
+│   ├── common/
+│   ├── utils/
+│   └── test/
+│
+├── js/
+│
+│   ├── common.js
+│   ├── animation.js
+│   ├── flowchart.js
+│   └── visualization.js
+│
+├── css/
+│
+│   ├── style.css
+│   ├── algorithm.css
+│   ├── theory.css
+│   ├── demo.css
+│   ├── animation.css
+│   ├── responsive.css
+│   └── dark.css
+│
+└── assets/
+    ├── images/
+    ├── icons/
+    ├── svg/
+    ├── videos/
+    ├── pdf/
+    └── documents/
